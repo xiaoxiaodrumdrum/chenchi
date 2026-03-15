@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CHIEN-CHI, CHEN - Resume</title>
+
+<style>
+:root {
+  --blue:#0d56b3;
+  --text:#333;
+  --muted:#666;
+  --bg:#efefef;
+  --line:#8fb0de;
+}
+
+*{box-sizing:border-box;}
+
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  background:#dcdcdc;
+  color:var(--text);
+  line-height:1.5;
+}
+
+.page{
+  width:min(100%,900px);
+  margin:30px auto;
+  background:var(--bg);
+  padding:40px 48px 54px;
+  box-shadow:0 12px 30px rgba(0,0,0,0.08);
+}
+
+/* ===== Header ===== */
+
+header{
+  margin-bottom:28px;
+}
+
+h1{
+  margin:0 0 16px;
+  color:var(--blue);
+  font-size:2.8rem;
+  font-weight:800;
+  letter-spacing:1px;
+}
+
+.contact{
+  display:grid;
+  grid-template-columns:1fr 1fr 1.6fr;
+  gap:18px;
+  border-top:2px solid var(--line);
+  padding-top:12px;
+  font-size:0.95rem;
+  color:var(--muted);
+}
+
+.contact div{
+  position:relative;
+  min-height:46px;
+}
+
+.contact div+div::before{
+  content:"";
+  position:absolute;
+  left:-9px;
+  top:4px;
+  bottom:4px;
+  width:1px;
+  background:#b8c8df;
+}
+
+/* ===== Section ===== */
+
+.section{margin-top:30px;}
+
+.section-title{
+  display:grid;
+  grid-template-columns:auto 1fr;
+  gap:14px;
+  align-items:center;
+  margin-bottom:12px;
+}
+
+.section-title h2{
+  margin:0;
+  color:var(--blue);
+  font-size:1.6rem;
+  font-weight:800;
+  text-transform:uppercase;
+}
+
+.section-title .line{
+  height:2px;
+  background:var(--line);
+}
+
+.entry-head{
+  display:flex;
+  justify-content:space-between;
+  gap:16px;
+  align-items:baseline;
+  margin-bottom:8px;
+}
+
+.entry-head strong{font-size:1.15rem;}
+
+.year{
+  color:#3b78c8;
+  font-style:italic;
+  white-space:nowrap;
+  font-weight:600;
+}
+
+ul{
+  margin:8px 0 0 22px;
+  padding:0;
+}
+
+li{margin:5px 0;}
+
+.skills p{margin-top:6px;}
+
+.activities li{
+  display:flex;
+  justify-content:space-between;
+  gap:14px;
+}
+
+.exchange-note{
+  margin-left:22px;
+  margin-top:4px;
+  color:var(--muted);
+}
+
+/* ===== Mobile ===== */
+
+@media(max-width:760px){
+  .page{padding:26px 22px 36px;}
+  h1{font-size:2.1rem;}
+  .contact{grid-template-columns:1fr;}
+  .contact div+div::before{display:none;}
+  .entry-head,
+  .activities li{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<main class="page">
+
+<header>
+<h1>CHIEN-CHI, CHEN</h1>
+
+<div class="contact">
+<div>
+<div>sylviachen0512@gmail.com</div>
+<div>112304044@g.nccu.edu.tw</div>
+</div>
+
+<div>
+<div>+886-963-226-917</div>
+</div>
+
+<div>
+<div>5 F., No. 52, Sec. 1, Chongxin Rd., Sanchong Dist., New Taipei City 241001, Taiwan (R.O.C.)</div>
+</div>
+</div>
+</header>
+
+<!-- Objective -->
+<section class="section">
+<div class="section-title"><h2>Objective</h2><div class="line"></div></div>
+<p>To apply for a summer internship at Land and Houses Bank</p>
+</section>
+
+<!-- Education -->
+<section class="section">
+<div class="section-title"><h2>Education</h2><div class="line"></div></div>
+
+<div class="entry-head">
+<strong>National Chengchi University (NCCU), Taipei, Taiwan (R.O.C.)</strong>
+<span class="year">2023 - Present</span>
+</div>
+
+<p>B.A. in Statistics, Department of Statistics, College of Commerce</p>
+
+<ul>
+<li>English Taught Program (ETP), Certificate Track (in progress) since Sept. 2023</li>
+<li>FinTech Program, Certificate Track (in progress) since Feb. 2025</li>
+</ul>
+</section>
+
+<!-- Experience -->
+<section class="section">
+<div class="section-title"><h2>Relevant Experience</h2><div class="line"></div></div>
+
+<div class="entry-head">
+<strong>Honorable Mention, 2025 NCCU Startup Star Competition</strong>
+<span class="year">2025</span>
+</div>
+
+<ul>
+<li>Developed a startup business model aligned with SDG targets</li>
+<li>Conducted market analysis and financial projections</li>
+<li>Presented to the panel of judges</li>
+</ul>
+</section>
+
+<!-- Skills -->
+<section class="section skills">
+<div class="section-title"><h2>Skill</h2><div class="line"></div></div>
+
+<p><strong>Technical:</strong></p>
+<ul>
+<li>Basic skills in R, Excel, and Access</li>
+<li>Data analysis (foundational level)</li>
+</ul>
+
+<p><strong>Soft Skills:</strong></p>
+<ul>
+<li>Strong communication and teamwork ability</li>
+</ul>
+
+<p><strong>Languages:</strong></p>
+<ul>
+<li>Mandarin (Native)</li>
+<li>English (TOEIC L&R: 825, 2025)</li>
+<li>French (Basic)</li>
+</ul>
+</section>
+
+<!-- Activities -->
+<section class="section activities">
+<div class="section-title"><h2>Activities</h2><div class="line"></div></div>
+
+<ul>
+<li><span>Buddy Program</span><span class="year">2024</span></li>
+<li><span>Welcome Family</span><span class="year">2024–2025</span></li>
+<li><span>Judo Club Member</span><span class="year">2023–2024</span></li>
+<li><span>Language Partner</span><span class="year">2025</span></li>
+<li><span>Exchange Program (Accepted)</span><span class="year">Incoming Exchange Student, 2027</span></li>
+</ul>
+
+<p class="exchange-note">Excelia Business School, France</p>
+
+</section>
+
+</main>
+</body>
+</html>
